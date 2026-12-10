@@ -1,4 +1,4 @@
-var CACHE_NAME = 'encaixes-v110'; // Subir este número a cada publicação força a atualização
+var CACHE_NAME = 'encaixes-v111'; // Subir este número a cada publicação força a atualização
 
 var urlsToCache = [
     './',
